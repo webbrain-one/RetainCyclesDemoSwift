@@ -1,5 +1,7 @@
+
+
 # RetainCyclesDemoSwift
-This project gives a demo and step-by-step commits to remove retain cycles in difference scenarios
+This project gives a demo and step-by-step commits to remove retain cycles in different scenarios
 
 
 Retain cyles cause memory leaks. They are bad for your app as well as for the ecosystem. 
